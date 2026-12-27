@@ -1,0 +1,264 @@
+(footprint "Balun_BN-43-2402"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "T4"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "7db2fdf8-3a31-49b1-bbe0-384316bce1d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BN43-2402 2T:2+2T"
+		(at 0 -5 0)
+		(layer "F.Fab")
+		(uuid "765e7c3c-106b-4815-af4e-14e08cfe6fa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e506a6e-22f4-4226-b860-f6589ba244ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Transformer, single primary, split secondary"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3bf1622-c10d-41b5-8cc2-d495371154f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "NON-JLCPCB"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0e0f06f-f4ba-47a6-a309-fac1ca165524")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "BN-43-2402"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6cb8e932-2131-4372-b3f4-3c64a416aff3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Fair-Rite"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99922758-4ef8-487e-8c00-1fc0e223a13d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB_Class" "manual_non_jlcpcb"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2583ba8f-c02d-4b25-a115-5779af3030d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CDFER_Library" "NON-JLCPCB — Hand-wound mixer transformer (DNP at JLCPCB)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0650b23-b51d-41f2-8c5c-2b9bda5208ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Note" "CRITICAL: Not in JLCPCB/CDFER library. Hand-wind on Fair-Rite BN-43-2402. Mark DNP for SMT."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa10b328-0c6b-498e-b9d8-927b2ab27744")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/Channels/")
+	(sheetfile "channels.kicad_sch")
+	(attr through_hole dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.25 -3.5)
+		(end 3.25 -3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe3b2231-da66-4249-8ae8-a2fb509008fd")
+	)
+	(fp_line
+		(start -3.25 3.5)
+		(end -3.25 -3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "586c0834-54a7-4924-9622-f304bd6f2772")
+	)
+	(fp_line
+		(start 3.25 -3.5)
+		(end 3.25 3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2ee5e03-8e03-491c-ba8b-2eee66c67dbf")
+	)
+	(fp_line
+		(start 3.25 3.5)
+		(end -3.25 3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f84b92e4-dd50-48c6-aaf8-c20b5f88bce7")
+	)
+	(fp_line
+		(start -4.75 -3.5)
+		(end 4.75 -3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae06fc9d-c2c9-4b8d-b703-4ac382a9c3bb")
+	)
+	(fp_line
+		(start -4.75 3.5)
+		(end -4.75 -3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3f7359cb-e1c3-4edb-9701-1ef9cae21527")
+	)
+	(fp_line
+		(start -4.75 3.5)
+		(end 4.75 3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3245e7ec-67a0-41ec-8ec4-3cf46147f86f")
+	)
+	(fp_line
+		(start 4.75 -3.5)
+		(end 4.75 3.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aca713f9-bfbf-4b30-8bfa-a9c397faed24")
+	)
+	(pad "1" thru_hole circle
+		(at -4.25 -1.524)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5743ab0e-c1a9-46e7-ab70-eddd86947298")
+	)
+	(pad "2" thru_hole circle
+		(at -4.25 1.524)
+		(size 1.5 1.5)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7bdb2e8c-37db-47a6-94b3-caeac34725a3")
+	)
+	(pad "3" thru_hole circle
+		(at 4.25 2.5)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "38f1c8c0-c3c9-4564-8716-7325d6f87b7e")
+	)
+	(pad "4" thru_hole circle
+		(at 4.25 0)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e96cbfe5-47d7-40db-92c9-1caa989610c9")
+	)
+	(pad "5" thru_hole circle
+		(at 4.3 -2.5)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a8522ce7-84a5-42b0-9cc5-eb36e6935a7c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD7_USER_3DMODEL_DIR}/BN-43-202.step"
+		(offset
+			(xyz -3 1.25 1.5)
+		)
+		(scale
+			(xyz 0.45 0.4 0.45)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PiPicoVNA_Special") (type "KiCad") (uri "${KIPRJMOD}/PiPicoVNA_Special.pretty") (options "") (descr ""))
+)
