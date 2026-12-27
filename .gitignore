@@ -79,7 +79,8 @@ __pycache__/
 /gerber/
 /gerbers/
 /fabrication/
-/production/
+production/
+production/*
 /jlcpcb/
 **/build/
 
